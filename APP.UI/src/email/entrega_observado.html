@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Observación de entrega</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        font-family: "Roboto";
+      }
+      .headBoardMail {
+        background-color: var(--Primary, #1c2536);
+        padding: 5px 5px 5px 5px;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+      }
+      .headBoardMail p {
+        color: white;
+        margin-left: 15px;
+        font-size: 2em;
+        font-weight: bolder;
+      }
+      .headBoardMail img {
+        max-height: 60px;
+        max-width: 60px;
+        margin-top: auto;
+        margin-bottom: auto;
+        margin-left: 10px;
+      }
+      .bodyMailContent {
+        padding: 5px 10px 10px 10px;
+        text-align: justify;
+        width: 100%;
+      }
+      .footerDeliverable {
+        background-color: var(--Primary, #1c2536);
+        border-radius: 0px;
+        color: #fff;
+        width: 100%;
+      }
+      .titulo {
+        color: rgb(17, 40, 103);
+      }
+      .space {
+        margin-bottom: 7px;
+      }
+      .bodyTotalMailNote {
+        border: 2px solid rgb(134, 119, 119);
+        border-radius: 5px;
+        font-family: Arial;
+        width: 60%;
+      }
+      .spaceSide {
+        background-color: var(--Primary, #1c2536);
+        width: 20px;
+      }
+      .bodyMail {
+        display: flex;
+        flex-direction: row;
+      }
+      .footerLink {
+        display: flex;
+        text-align: center;
+        font-size: 16px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        margin-left: 190px;
+      }
+      .footerLink a {
+        color: #fff;
+      }
+      .footerLink p {
+        margin: 0;
+      }
+      @media (max-width: 768px) {
+        .bodyTotalMailNote {
+          max-width: 100%;
+          min-width: 100%;
+        }
+        .footerLink {
+          max-width: 90%;
+          min-width: 90%;
+          margin-left: 0px;
+        }
+        .footerLink p {
+          margin-left: 20%;
+        }
+      }
+      @media (max-width: 480px) {
+        .bodyTotalMailNote {
+          max-width: 100%;
+          min-width: 100%;
+        }
+        .footerLink {
+          max-width: 80%;
+          min-width: 80%;
+          margin-left: 0px;
+        }
+        .footerLink p {
+          margin-left: 20%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bodyTotalMailNote">
+      <div class="headBoardMail">
+        <img src="{{url_icono_SACP}}" />
+      </div>
+      <div class="bodyMail">
+        <div class="spaceSide"></div>
+
+        <div class="bodyMailContent">
+          <h3 class="titulo">Observación de entregable</h3>
+          <p style="margin-top: 0; margin-bottom: 7px;">
+            Estimado/a alumno/a {{nombre_alumno}}, se ha realizado la observación
+            del siguiente entregable:
+          </p>
+          <ul style="margin-top:0px; margin-bottom:0px;">
+            <li class="space">
+              <span style="display: inline-block; width: 90px">Curso:</span>
+              <span
+                style="display: inline-block; min-width: 30px; max-width: auto"
+                >{{nombre_curso}}</span
+              >
+            </li>
+            <li class="space">
+              <span style="display: inline-block; width: 90px">Horario:</span>
+              <span
+                style="display: inline-block; min-width: 30px; max-width: auto"
+                >{{horario_curso}}</span
+              >
+            </li>
+            <li class="space">
+              <span style="display: inline-block; width: 90px"
+                >Entregable:</span
+              >
+              <span
+                style="display: inline-block; min-width: 30px; max-width: auto"
+                >{{nombre_entregable}}</span
+              >
+            </li>
+            <li class="space">
+              <span style="display: inline-block; width: 90px">Estado:</span>
+              <span
+                style="display: inline-block; min-width: 30px; max-width: auto"
+                >{{estado_entregable}}</span
+              >
+            </li>
+          </ul>
+            {% if comentario_entregable is defined and comentario_entregable %}
+                <p style="margin-top: 6px; margin-bottom: 7px;">
+                    Adicional a esto, el/la supervisor/a {{nombre_supervisor}} ha realizado el siguiente comentario:
+                    <br>
+                    {{comentario_entregable}}
+                </p>
+            {% endif %}
+          <p style="margin-top: 0; margin-bottom: 7px;">
+            Si tienes alguna pregunta o necesitas ayuda, por favor no dudes en
+            contactarnos.
+          </p>
+          <p style="margin-top: 0; margin-bottom: 7px;">Saludos cordiales,</p>
+          <p style="margin-top: 0; margin-bottom: 7px;">Sistema de Administración de Cursos de PSP</p>
+        </div>
+
+        <div class="spaceSide"></div>
+      </div>
+      <div class="bodyMail">
+        <div class="spaceSide"></div>
+
+        <div class="footerDeliverable">
+          <p style="margin-top: 20px; font-size: 16px; margin-bottom: 0px">
+            Usted está recibiendo este correo porque forma parte de los usuarios
+            registrados en nuestro de Sistema de Administración de Cursos de PSP
+          </p>
+          <div class="footerLink">
+            <p style="margin-right: 8px">Link de nuestra página:</p>
+            <footer>
+              <a target="_blank" href="{{link_sistema}}">SACP</a>
+            </footer>
+          </div>
+        </div>
+
+        <div class="spaceSide"></div>
+      </div>
+    </div>
+  </body>
+</html>

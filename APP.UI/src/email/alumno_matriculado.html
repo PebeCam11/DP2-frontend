@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Correo al estudiante</title>
+    <style>
+        body {
+          display: flex;
+          justify-content: center;
+          max-width: 1500px;
+          min-width: 1500px;
+          font-family: "Roboto";
+        }
+        .headBoardMail {
+          background-color: var(--Primary, #1c2536);
+          padding: 5px 5px 5px 5px;
+          display: flex;
+          align-items: center;
+          flex-direction: row;
+          max-height: 88px;
+          min-height: 88px;
+        }
+        .headBoardMail p {
+          color: white;
+          margin-left: 15px;
+          font-size: 2em;
+          font-weight: bolder;
+        }
+        .headBoardMail img {
+          max-height: 60px;
+          max-width: 60px;
+          margin-top: auto;
+          margin-bottom: auto;
+          margin-left: 10px;
+        }
+        .bodyMailContent {
+          padding: 5px 10px 10px 10px;
+          text-align: left;
+          width: 100%;
+        }
+        .footerDeliverable {
+          background-color: var(--Primary, #1C2536);
+          border-radius: 0px;
+          color: #FFF;
+          width: 100%;
+        }
+        .bodyTotalMailNote{
+          border: 2px solid rgb(134, 119, 119);
+          border-radius: 5px;
+          max-width: 70%;
+          min-width: 70%;
+        }
+        .space{
+          margin-bottom: 10px;
+        }
+        .spaceSide{
+          background-color: var(--Primary, #1C2536);
+          width: 20px;
+        }
+        .bodyMail{
+          display: flex;
+          flex-direction: row;
+        }
+        .footerLink {
+          display: flex;
+          text-align: left;
+          font-size: 16px;
+          margin-top: 10px;
+          margin-bottom: 20px;
+          padding: 10px;
+          margin-left:30%;
+        }
+        .footerLink a {
+          color: #FFF;
+        }
+        .footerLink p {
+          margin: 0;
+        }
+        .imagenSACPLOGO{
+          max-width: 120px;
+          min-width: 120px;
+          max-height: 40px;
+          min-height: 40px;
+        }
+        @media (max-width: 768px) {
+          .bodyTotalMailNote{
+            max-width:100%;
+            min-width:100%;
+          }
+          .footerLink {
+            max-width: 90%;
+            min-width: 90%;
+            margin-left:0px;
+          }
+          .footerLink p{
+            margin-left:20%;
+          }
+        }
+        @media (max-width: 480px) {
+          .bodyTotalMailNote{
+            max-width:100%;
+            min-width:100%;
+          }
+          .footerLink {
+            max-width: 80%;
+            min-width: 80%;
+            margin-left:0px;
+          }
+          .footerLink p{
+            margin-left:20%;
+          }
+        }
+        .listNotOrder{
+          margin-left: 0;
+          padding-left: 20px;
+          margin-top: 5px;
+        }
+        .itemNotOrder{
+          margin-bottom: 5px;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="bodyTotalMailNote">
+        <div class="headBoardMail">
+          <img class="imagenSACPLOGO" src={{url_icono_SACP}}/>
+        </div>
+        <div class="bodyMail">
+          <div class="spaceSide"></div>
+          <div class="bodyMailContent">
+            <h3>Notificación de matriculación exitosa</h3>
+            <p style="margin-bottom: 6px;">Estimado/a alumno/a {{nombre_alumno}},</p>
+            <p style="margin-top: 0; margin-bottom: 6px;">
+              Queremos informarle que su matrícula en el curso
+              {{nombre_curso}} en el horario {{clave_horario}} ha sido exitosa.
+            </p>
+            <p style="margin-top: 0; margin-bottom: 6px;">
+                Para completar el proceso de matrícula, deberá:
+            </p>
+
+            <ol style="margin-top:6px;margin-bottom:0px;">
+              <li class="itemNotOrder">
+                Seleccionar su horario de disponibilidad.
+              </li>
+              <li>
+                Completar la información básica, es decir:
+                <ul class="listNotOrder">
+                  <li class="itemNotOrder">
+                    Completar los campos asociados a la información de la empresa en donde realiza las
+                    prácticas.
+                  </li>
+                  <li class="itemNotOrder">
+                    Indicar el grupo en el cual pertenece la empresa.
+                  </li>
+                  <li class="itemNotOrder">
+                    Completar la información del(de los) jefe(s) que tiene a su cargo.
+                  </li>
+                </ul>
+              </li>
+            </ol>
+            
+            <p style="margin-top:6px; margin-bottom:0px;">
+                Estos son pasos cruciales para la correcta matricula en el curso y garantizar la asignación
+                adecuada de los respectivos supervisores.
+            </p>
+            <p style="margin-top:6px; margin-bottom:0px;">
+            Por favor, no dude en ponerse en contacto con nosotros si tiene alguna
+            pregunta o necesita más información.
+            </p>
+            <p style="margin-top:6px; margin-bottom:0px;">Saludos cordiales,</p>
+            <p style="margin-top:6px; margin-bottom:0px;">Sistema de Administración de Cursos de PSP</p>
+        </div>
+        <div class="spaceSide"></div>
+        </div>
+        
+        <div class="bodyMail">
+          <div class="spaceSide">
+          </div>
+  
+          <div class="footerDeliverable">
+            <p style="margin-top: 20px; font-size: 16px; margin-bottom: 0px;">
+              Usted está recibiendo este correo porque forma parte de los usuarios registrados en nuestro 
+              de Sistema de Administración de Cursos de PSP</p>
+            <div class="footerLink">
+              <p style="margin-right: 8px;">
+                Link de nuestra página: 
+              </p>
+              <footer>
+                <a target="_blank" href="{{link_sistema}}">SACP</a>
+              </footer>
+            </div>
+          </div>
+  
+          <div class="spaceSide">
+          </div>
+  
+        </div>
+    </div>
+  </body>
+</html>

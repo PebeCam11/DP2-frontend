@@ -1,0 +1,30 @@
+html {
+  font-size: 12px;
+}
+
+body {
+  margin: 0;
+}
+
+:root {
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.hidescroll {
+  scrollbar-width: 0 !important;
+}
+
+.hidescroll::-webkit-scrollbar {
+  display: none;
+  width: 0 !important;
+}
+
+.globalLoading {
+  transition: opacity 0.5s;
+  pointer-events: none;
+  opacity: 1;
+}
+.globalLoading.hide {
+  opacity: 0;
+  pointer-events: none;
+}

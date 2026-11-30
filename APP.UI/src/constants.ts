@@ -1,0 +1,10 @@
+export const REACT_APP_API_URL='http://localhost:8000/api/'
+export const REACT_APP_CLIENT_ID='xxxx'
+export const REACT_APP_CLIENT_SECRET='xxxx'
+
+export const ROL_SUPERVISOR='Supervisor'
+export const ROL_COORDINADOR='Coordinador'
+export const ROL_ALUMNO='Alumno'
+export const ROL_ADMINISTRADOR='Administrador'
+export const ROL_EMPLEADOR='Empleador'
+export const ROL_USUARIO_FCI='Usuario FCI'
